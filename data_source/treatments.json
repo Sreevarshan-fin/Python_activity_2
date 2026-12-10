@@ -1,0 +1,1 @@
+[{"treatment_id":"T002","treatment_type":"ECG","description":"","cost":800.0},{"treatment_id":"T003","treatment_type":"X-Ray","description":"","cost":1200.0},{"treatment_id":"T004","treatment_type":"Blood Test","description":"","cost":650.0},{"treatment_id":"T001","treatment_type":"Consultation","description":"","cost":500.0}]
